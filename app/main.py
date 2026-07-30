@@ -4,7 +4,7 @@ from app.ingestion import ingest_pdf
 from app.retrieval import retrieve_context
 from app.llm import generate_answer
 
-app = FastAPI(title="RAG PDF Assistant")
+app = FastAPI(title="Simple RAG PDF")
 
 
 @app.post("/ingest")
